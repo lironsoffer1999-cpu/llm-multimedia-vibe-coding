@@ -1,0 +1,78 @@
+{
+  "project_title": "Smart City AI",
+  "tagline": "Transforming Urban Chaos into Intelligent Living",
+  "duration_seconds": 60,
+  "fps": 30,
+  "style": {
+    "visual_identity": "modern corporate, futuristic, clean, blue and green palette",
+    "colors": ["#0B1F3A", "#1E88E5", "#00C853", "#E3F2FD"],
+    "font_style": "clean sans-serif",
+    "motion_style": "smooth transitions, data flow animations, subtle zooms"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Urban Chaos",
+      "time_range": "0-20s",
+      "duration_seconds": 20,
+      "visuals": [
+        "crowded city skyline",
+        "traffic congestion",
+        "pollution haze",
+        "rising energy usage graph"
+      ],
+      "text_overlays": [
+        "Cities are growing faster than ever.",
+        "Traffic congestion.",
+        "Air pollution.",
+        "Energy waste."
+      ],
+      "voiceover": "Modern cities face growing challenges: traffic congestion, pollution, and resource waste.",
+      "emotion": "pressure, overload, urgency",
+      "transition": "fade from dark city background into animated data noise"
+    },
+    {
+      "id": 2,
+      "title": "AI Takes Control",
+      "time_range": "20-40s",
+      "duration_seconds": 20,
+      "visuals": [
+        "digital city network",
+        "AI dashboard",
+        "traffic data streams",
+        "energy and environment indicators"
+      ],
+      "text_overlays": [
+        "Smart City AI analyzes data in real time.",
+        "Traffic.",
+        "Energy.",
+        "Environment.",
+        "One intelligent system."
+      ],
+      "voiceover": "Smart City AI connects sensors, traffic systems, energy grids, and environmental data into one intelligent platform.",
+      "emotion": "control, clarity, innovation",
+      "transition": "data streams connect into a glowing city grid"
+    },
+    {
+      "id": 3,
+      "title": "Intelligent Living",
+      "time_range": "40-60s",
+      "duration_seconds": 20,
+      "visuals": [
+        "clean smart city",
+        "smooth traffic flow",
+        "green energy icons",
+        "clear sky and connected citizens"
+      ],
+      "text_overlays": [
+        "Less congestion.",
+        "Cleaner air.",
+        "Smarter energy.",
+        "Transforming Urban Chaos into Intelligent Living."
+      ],
+      "voiceover": "With smarter decisions, cities become cleaner, more efficient, and better places to live.",
+      "emotion": "optimism, progress, future",
+      "transition": "bright fade out with final title"
+    }
+  ]
+}
