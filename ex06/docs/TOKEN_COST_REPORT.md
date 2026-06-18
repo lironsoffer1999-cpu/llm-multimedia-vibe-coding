@@ -54,17 +54,17 @@ Estimated total token usage:
 
 |-----------|------------------|
 
-| Planning and brainstorming | 8,000 |
+| Planning and brainstorming | 12,000 |
 
-| Documentation generation | 12,000 |
+| Documentation generation | 15,000 |
 
-| Script and JSON generation | 6,000 |
+| Script and JSON generation | 8,000 |
 
-| Refinements and revisions | 9,000 |
+| Remotion implementation and revisions | 15,000 |
 
-| Total | \~35,000 |
+| Final QA and documentation review | 5,000 |
 
-
+| Total | \~55,000 |
 
 \---
 
@@ -82,7 +82,7 @@ Estimated commercial equivalent:
 
 
 
-\- Input and output token usage: \~35,000 tokens
+\- Input and output token usage: \~55,000 tokens
 
 \- Estimated cost: less than $1 USD
 
