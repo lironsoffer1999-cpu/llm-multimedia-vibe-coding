@@ -344,7 +344,7 @@ Render the final video:
 
 ```bash
 
-npx remotion render
+npx remotion render src/index.ts MyComp out/smart-city-ai.mp4
 
 ```
 
